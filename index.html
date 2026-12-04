@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chasing Cold: The Future of Skiing in North Carolina</title>
+
+  <!-- Bootstrap (page layout) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Leaflet (core mapping library) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container-fluid px-4">
+      <p class="kicker">An interactive map companion to WUNC News</p>
+      <h1>Chasing Cold</h1>
+      <p class="subtitle">North Carolina ski resorts in a warming winter</p>
+    </div>
+  </header>
+
+  <main class="container-fluid px-4 py-3">
+    <div class="row g-3">
+
+      <!-- LEFT: intro panel + controls -->
+      <aside class="col-lg-3 order-2 order-lg-1">
+        <div class="panel">
+          <h2>The story</h2>
+          <p>North Carolina has some of the highest ski slopes in the East, but it sits far south for skiing.
+            Resorts here survive on short windows of cold weather and expensive snowmaking. As one resort
+            marketer told WUNC, running a ski area is <em>"kind of like farming… you're at mercy to the weather."</em></p>
+          <p>The article explains the problem but never shows <strong>where</strong> winters are warming.
+            This map shades every county by how much warmer or colder its winter was than normal, and places
+            the state's six ski areas on top.</p>
+          <a class="btn btn-outline-light btn-sm" target="_blank" rel="noopener"
+             href="https://www.wunc.org/sports/2023-01-24/future-ski-nc-resorts-warmer-temperatures-industry-reality">
+             Read the WUNC article &rarr;</a>
+        </div>
+
+        <div class="panel">
+          <h2>Pick a winter</h2>
+          <select id="winter-select" class="form-select" aria-label="Select a winter"></select>
+          <input id="winter-slider" type="range" class="form-range mt-2" min="2015" max="2026" step="1" aria-label="Winter slider">
+          <p id="winter-summary" class="small mb-0"></p>
+        </div>
+
+        <div class="panel">
+          <h2>How to use</h2>
+          <ul class="small mb-0">
+            <li>Hover over a county to see its winter temperature anomaly.</li>
+            <li>Click a ski area to zoom in and see its stats.</li>
+            <li>Turn layers on and off with the control in the map's top-right corner.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- CENTER: map -->
+      <section class="col-lg-6 order-1 order-lg-2">
+        <div id="map" role="region" aria-label="Map of North Carolina winter temperature anomalies and ski areas"></div>
+      </section>
+
+      <!-- RIGHT: resort side panel -->
+      <aside class="col-lg-3 order-3">
+        <div class="panel" id="resort-panel">
+          <h2>Ski area details</h2>
+          <p class="small">Click a ski area on the map, or choose one here:</p>
+          <div id="resort-list" class="d-grid gap-1"></div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container-fluid px-4">
+      <p><strong>Data sources:</strong>
+        Winter temperatures and anomalies: <a href="https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/county/time-series" target="_blank" rel="noopener">NOAA NCEI Climate at a Glance</a>
+        (December–February average temperature compared with the 1991–2020 normal) &middot;
+        County boundaries: <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener">U.S. Census Bureau cartographic boundaries</a> &middot;
+        Ski area locations: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> / <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a> &middot;
+        Resort statistics: resort websites and <a href="https://www.onthesnow.com" target="_blank" rel="noopener">OnTheSnow</a> &middot;
+        Basemap: Esri World Shaded Relief.</p>
+      <p><strong>Built with</strong> Leaflet, Bootstrap, and Google Fonts. Story: Josh Sullivan, "The future of ski in NC," <em>WUNC News</em>, Jan. 24, 2023.</p>
+      <p>Map by Joshua Turner &middot; GHY 4812 Web Mapping &middot; Appalachian State University &middot; 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

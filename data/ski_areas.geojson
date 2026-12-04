@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-81.8805, 36.1914] },
+      "properties": { "name": "Beech Mountain Resort", "county": "Watauga", "summit": 5506, "vertical": 830, "trails": 17, "website": "https://www.beechmountainresort.com", "note": "The resort featured in the WUNC article. Highest ski summit in eastern North America." } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-81.8645, 36.1277] },
+      "properties": { "name": "Sugar Mountain Resort", "county": "Avery", "summit": 5300, "vertical": 1200, "trails": 21, "website": "https://www.skisugar.com", "note": "Largest vertical drop in North Carolina; first resort to open in the 2022–23 season." } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-83.0908, 35.5592] },
+      "properties": { "name": "Cataloochee Ski Area", "county": "Haywood", "summit": 5400, "vertical": 740, "trails": 18, "website": "https://cataloochee.com", "note": "North Carolina's first ski area (1961), near Maggie Valley in the Great Smokies." } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-82.5102, 35.9510] },
+      "properties": { "name": "Hatley Pointe", "county": "Madison", "summit": 4700, "vertical": 700, "trails": 23, "website": "https://www.hatleypointe.com", "note": "Formerly Wolf Ridge; renamed and reopened under new ownership in 2023." } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-81.6629, 36.1738] },
+      "properties": { "name": "Appalachian Ski Mountain", "county": "Watauga", "summit": 4000, "vertical": 365, "trails": 12, "website": "https://www.appskimtn.com", "note": "Family-run since 1962, just outside Blowing Rock and Boone." } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-83.0595, 35.1225] },
+      "properties": { "name": "Sapphire Valley Ski Area", "county": "Jackson", "summit": 3400, "vertical": 200, "trails": 3, "website": "https://www.sapphirevalley.com", "note": "The state's smallest and southernmost ski area, and the lowest summit." } }
+  ]
+}
