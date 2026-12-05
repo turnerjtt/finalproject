@@ -3,16 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chasing Cold: The Future of Skiing in North Carolina</title>
+  <title>A Changing Climate for North Carolina Skiing</title>
 
   <!-- Bootstrap (page layout) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <!-- Leaflet (core mapping library) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,8 +16,7 @@
   <!-- HEADER -->
   <header class="site-header">
     <div class="container-fluid px-4">
-      <p class="kicker">An interactive map companion to WUNC News</p>
-      <h1>Chasing Cold</h1>
+      <h1>A Changing Climate for North Carolina Skiing</h1>
       <p class="subtitle">North Carolina ski resorts in a warming winter</p>
     </div>
   </header>
@@ -32,7 +27,7 @@
       <!-- LEFT: intro panel + controls -->
       <aside class="col-lg-3 order-2 order-lg-1">
         <div class="panel">
-          <h2>The story</h2>
+          <h2>Geographic context</h2>
           <p>North Carolina has some of the highest ski slopes in the East, but it sits far south for skiing.
             Resorts here survive on short windows of cold weather and expensive snowmaking. As one resort
             marketer told WUNC, running a ski area is <em>"kind of like farming… you're at mercy to the weather."</em></p>
@@ -42,6 +37,13 @@
           <a class="btn btn-outline-light btn-sm" target="_blank" rel="noopener"
              href="https://www.wunc.org/sports/2023-01-24/future-ski-nc-resorts-warmer-temperatures-industry-reality">
              Read the WUNC article &rarr;</a>
+        </div>
+
+        <div class="panel">
+          <h2>Who is this map for?</h2>
+          <p class="small mb-0">This map is mainly for North Carolina skiers and visitors who want to compare
+            ski locations with county winter temperatures. It can also help WUNC readers see the article's
+            climate concern at the state level.</p>
         </div>
 
         <div class="panel">
@@ -78,6 +80,23 @@
     </div>
   </main>
 
+  <section class="project-notes">
+    <div class="container-fluid px-4">
+      <h2>About the project</h2>
+      <div class="notes-grid">
+        <div>
+          <h3>Web article</h3>
+          <p>The map gives a geographic view of the WUNC article. It shows temperature anomalies for
+            NC counties while placing the state's ski areas in the same view.</p>
+        </div>
+        <div>
+          <h3>Use and users</h3>
+          <p>Designed for skiers, visitors, and WUNC readers interested in how warm winters affect ski areas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container-fluid px-4">
@@ -88,7 +107,7 @@
         Ski area locations: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> / <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a> &middot;
         Resort statistics: resort websites and <a href="https://www.onthesnow.com" target="_blank" rel="noopener">OnTheSnow</a> &middot;
         Basemap: Esri World Shaded Relief.</p>
-      <p><strong>Built with</strong> Leaflet, Bootstrap, and Google Fonts. Story: Josh Sullivan, "The future of ski in NC," <em>WUNC News</em>, Jan. 24, 2023.</p>
+      <p><strong>Built with</strong> Leaflet and Bootstrap. Story: Josh Sullivan, "The future of ski in NC," <em>WUNC News</em>, Jan. 24, 2023.</p>
       <p>Map by Joshua Turner &middot; GHY 4812 Web Mapping &middot; Appalachian State University &middot; 2026</p>
     </div>
   </footer>
